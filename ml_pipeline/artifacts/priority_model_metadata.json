@@ -1,0 +1,14 @@
+{
+    "model": "Logistic Regression",
+    "features": [
+        "complaint text",
+        "final student-submitted category"
+    ],
+    "target": "priority",
+    "dataset_records": 900,
+    "training_records": 720,
+    "testing_records": 180,
+    "split": "Stratified 80/20",
+    "random_state": 42,
+    "note": "Synthetic prototype data; validate with independent human-reviewed complaints."
+}

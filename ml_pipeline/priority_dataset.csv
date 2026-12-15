@@ -1,0 +1,901 @@
+complaint_id,complaint,location,category,priority
+1,Students reported that exposed live electrical wires are accessible to students. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+2,A maintenance request states that exposed live electrical wires are accessible to students. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+3,It has been observed that exposed live electrical wires are accessible to students. The problem was noticed during normal campus hours.,Library,Electrical,High
+4,The campus support team was informed that exposed live electrical wires are accessible to students. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+5,A complaint was submitted because exposed live electrical wires are accessible to students. The issue has been reported for resolution.,Auditorium,Electrical,High
+6,"During a campus inspection, staff found that exposed live electrical wires are accessible to students. Kindly investigate and take suitable action.",Canteen,Electrical,High
+7,Students reported that burning smell and sparks are coming from the main electrical panel. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+8,A maintenance request states that burning smell and sparks are coming from the main electrical panel. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+9,It has been observed that burning smell and sparks are coming from the main electrical panel. The problem was noticed during normal campus hours.,Library,Electrical,High
+10,The campus support team was informed that burning smell and sparks are coming from the main electrical panel. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+11,A complaint was submitted because burning smell and sparks are coming from the main electrical panel. The issue has been reported for resolution.,Auditorium,Electrical,High
+12,"During a campus inspection, staff found that burning smell and sparks are coming from the main electrical panel. Kindly investigate and take suitable action.",Canteen,Electrical,High
+13,Students reported that an electric shock was reported from a metal switchboard. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+14,A maintenance request states that an electric shock was reported from a metal switchboard. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+15,It has been observed that an electric shock was reported from a metal switchboard. The problem was noticed during normal campus hours.,Library,Electrical,High
+16,The campus support team was informed that an electric shock was reported from a metal switchboard. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+17,A complaint was submitted because an electric shock was reported from a metal switchboard. The issue has been reported for resolution.,Auditorium,Electrical,High
+18,"During a campus inspection, staff found that an electric shock was reported from a metal switchboard. Kindly investigate and take suitable action.",Canteen,Electrical,High
+19,Students reported that power cables are hanging dangerously in a crowded corridor. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+20,A maintenance request states that power cables are hanging dangerously in a crowded corridor. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+21,It has been observed that power cables are hanging dangerously in a crowded corridor. The problem was noticed during normal campus hours.,Library,Electrical,High
+22,The campus support team was informed that power cables are hanging dangerously in a crowded corridor. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+23,A complaint was submitted because power cables are hanging dangerously in a crowded corridor. The issue has been reported for resolution.,Auditorium,Electrical,High
+24,"During a campus inspection, staff found that power cables are hanging dangerously in a crowded corridor. Kindly investigate and take suitable action.",Canteen,Electrical,High
+25,Students reported that the electrical distribution board is overheating and smoking. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+26,A maintenance request states that the electrical distribution board is overheating and smoking. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+27,It has been observed that the electrical distribution board is overheating and smoking. The problem was noticed during normal campus hours.,Library,Electrical,High
+28,The campus support team was informed that the electrical distribution board is overheating and smoking. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+29,A complaint was submitted because the electrical distribution board is overheating and smoking. The issue has been reported for resolution.,Auditorium,Electrical,High
+30,"During a campus inspection, staff found that the electrical distribution board is overheating and smoking. Kindly investigate and take suitable action.",Canteen,Electrical,High
+31,Students reported that a damaged socket is sparking near a frequently used study area. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+32,A maintenance request states that a damaged socket is sparking near a frequently used study area. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+33,It has been observed that a damaged socket is sparking near a frequently used study area. The problem was noticed during normal campus hours.,Library,Electrical,High
+34,The campus support team was informed that a damaged socket is sparking near a frequently used study area. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+35,A complaint was submitted because a damaged socket is sparking near a frequently used study area. The issue has been reported for resolution.,Auditorium,Electrical,High
+36,"During a campus inspection, staff found that a damaged socket is sparking near a frequently used study area. Kindly investigate and take suitable action.",Canteen,Electrical,High
+37,Students reported that several exposed wires are creating an immediate safety hazard. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+38,A maintenance request states that several exposed wires are creating an immediate safety hazard. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+39,It has been observed that several exposed wires are creating an immediate safety hazard. The problem was noticed during normal campus hours.,Library,Electrical,High
+40,The campus support team was informed that several exposed wires are creating an immediate safety hazard. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+41,A complaint was submitted because several exposed wires are creating an immediate safety hazard. The issue has been reported for resolution.,Auditorium,Electrical,High
+42,"During a campus inspection, staff found that several exposed wires are creating an immediate safety hazard. Kindly investigate and take suitable action.",Canteen,Electrical,High
+43,Students reported that an electrical short circuit has caused smoke in the building. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+44,A maintenance request states that an electrical short circuit has caused smoke in the building. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+45,It has been observed that an electrical short circuit has caused smoke in the building. The problem was noticed during normal campus hours.,Library,Electrical,High
+46,The campus support team was informed that an electrical short circuit has caused smoke in the building. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+47,A complaint was submitted because an electrical short circuit has caused smoke in the building. The issue has been reported for resolution.,Auditorium,Electrical,High
+48,"During a campus inspection, staff found that an electrical short circuit has caused smoke in the building. Kindly investigate and take suitable action.",Canteen,Electrical,High
+49,Students reported that the main power connection is damaged and creating a fire risk. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+50,A maintenance request states that the main power connection is damaged and creating a fire risk. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+51,It has been observed that the main power connection is damaged and creating a fire risk. The problem was noticed during normal campus hours.,Library,Electrical,High
+52,The campus support team was informed that the main power connection is damaged and creating a fire risk. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+53,A complaint was submitted because the main power connection is damaged and creating a fire risk. The issue has been reported for resolution.,Auditorium,Electrical,High
+54,"During a campus inspection, staff found that the main power connection is damaged and creating a fire risk. Kindly investigate and take suitable action.",Canteen,Electrical,High
+55,Students reported that a broken electrical panel is accessible without any safety cover. Please arrange the appropriate maintenance.,Main Building,Electrical,High
+56,A maintenance request states that a broken electrical panel is accessible without any safety cover. This issue needs attention from the campus team.,Computer Laboratory,Electrical,High
+57,It has been observed that a broken electrical panel is accessible without any safety cover. The problem was noticed during normal campus hours.,Library,Electrical,High
+58,The campus support team was informed that a broken electrical panel is accessible without any safety cover. Students are requesting that the issue be addressed.,Science Block,Electrical,High
+59,A complaint was submitted because a broken electrical panel is accessible without any safety cover. The issue has been reported for resolution.,Auditorium,Electrical,High
+60,"During a campus inspection, staff found that a broken electrical panel is accessible without any safety cover. Kindly investigate and take suitable action.",Canteen,Electrical,High
+61,Students reported that all lights in the classroom are not working during lectures. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+62,A maintenance request states that all lights in the classroom are not working during lectures. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+63,It has been observed that all lights in the classroom are not working during lectures. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+64,The campus support team was informed that all lights in the classroom are not working during lectures. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+65,A complaint was submitted because all lights in the classroom are not working during lectures. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+66,"During a campus inspection, staff found that all lights in the classroom are not working during lectures. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+67,Students reported that the computer laboratory power sockets are not supplying electricity. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+68,A maintenance request states that the computer laboratory power sockets are not supplying electricity. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+69,It has been observed that the computer laboratory power sockets are not supplying electricity. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+70,The campus support team was informed that the computer laboratory power sockets are not supplying electricity. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+71,A complaint was submitted because the computer laboratory power sockets are not supplying electricity. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+72,"During a campus inspection, staff found that the computer laboratory power sockets are not supplying electricity. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+73,Students reported that several ceiling fans have stopped working in a lecture room. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+74,A maintenance request states that several ceiling fans have stopped working in a lecture room. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+75,It has been observed that several ceiling fans have stopped working in a lecture room. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+76,The campus support team was informed that several ceiling fans have stopped working in a lecture room. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+77,A complaint was submitted because several ceiling fans have stopped working in a lecture room. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+78,"During a campus inspection, staff found that several ceiling fans have stopped working in a lecture room. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+79,Students reported that the projector power connection is not working for scheduled classes. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+80,A maintenance request states that the projector power connection is not working for scheduled classes. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+81,It has been observed that the projector power connection is not working for scheduled classes. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+82,The campus support team was informed that the projector power connection is not working for scheduled classes. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+83,A complaint was submitted because the projector power connection is not working for scheduled classes. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+84,"During a campus inspection, staff found that the projector power connection is not working for scheduled classes. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+85,Students reported that repeated power interruptions are affecting an entire classroom. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+86,A maintenance request states that repeated power interruptions are affecting an entire classroom. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+87,It has been observed that repeated power interruptions are affecting an entire classroom. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+88,The campus support team was informed that repeated power interruptions are affecting an entire classroom. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+89,A complaint was submitted because repeated power interruptions are affecting an entire classroom. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+90,"During a campus inspection, staff found that repeated power interruptions are affecting an entire classroom. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+91,Students reported that the corridor lighting system is not functioning properly. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+92,A maintenance request states that the corridor lighting system is not functioning properly. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+93,It has been observed that the corridor lighting system is not functioning properly. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+94,The campus support team was informed that the corridor lighting system is not functioning properly. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+95,A complaint was submitted because the corridor lighting system is not functioning properly. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+96,"During a campus inspection, staff found that the corridor lighting system is not functioning properly. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+97,Students reported that multiple switches in the laboratory are not responding. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+98,A maintenance request states that multiple switches in the laboratory are not responding. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+99,It has been observed that multiple switches in the laboratory are not responding. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+100,The campus support team was informed that multiple switches in the laboratory are not responding. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+101,A complaint was submitted because multiple switches in the laboratory are not responding. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+102,"During a campus inspection, staff found that multiple switches in the laboratory are not responding. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+103,Students reported that the auditorium sound system has lost its electrical supply. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+104,A maintenance request states that the auditorium sound system has lost its electrical supply. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+105,It has been observed that the auditorium sound system has lost its electrical supply. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+106,The campus support team was informed that the auditorium sound system has lost its electrical supply. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+107,A complaint was submitted because the auditorium sound system has lost its electrical supply. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+108,"During a campus inspection, staff found that the auditorium sound system has lost its electrical supply. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+109,Students reported that electrical faults are interrupting practical sessions in the lab. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+110,A maintenance request states that electrical faults are interrupting practical sessions in the lab. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+111,It has been observed that electrical faults are interrupting practical sessions in the lab. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+112,The campus support team was informed that electrical faults are interrupting practical sessions in the lab. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+113,A complaint was submitted because electrical faults are interrupting practical sessions in the lab. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+114,"During a campus inspection, staff found that electrical faults are interrupting practical sessions in the lab. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+115,Students reported that several classroom electrical fixtures need maintenance. Please arrange the appropriate maintenance.,Main Building,Electrical,Medium
+116,A maintenance request states that several classroom electrical fixtures need maintenance. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Medium
+117,It has been observed that several classroom electrical fixtures need maintenance. The problem was noticed during normal campus hours.,Library,Electrical,Medium
+118,The campus support team was informed that several classroom electrical fixtures need maintenance. Students are requesting that the issue be addressed.,Science Block,Electrical,Medium
+119,A complaint was submitted because several classroom electrical fixtures need maintenance. The issue has been reported for resolution.,Auditorium,Electrical,Medium
+120,"During a campus inspection, staff found that several classroom electrical fixtures need maintenance. Kindly investigate and take suitable action.",Canteen,Electrical,Medium
+121,Students reported that one classroom light flickers occasionally. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+122,A maintenance request states that one classroom light flickers occasionally. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+123,It has been observed that one classroom light flickers occasionally. The problem was noticed during normal campus hours.,Library,Electrical,Low
+124,The campus support team was informed that one classroom light flickers occasionally. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+125,A complaint was submitted because one classroom light flickers occasionally. The issue has been reported for resolution.,Auditorium,Electrical,Low
+126,"During a campus inspection, staff found that one classroom light flickers occasionally. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+127,Students reported that a single fan makes a mild rattling noise while running. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+128,A maintenance request states that a single fan makes a mild rattling noise while running. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+129,It has been observed that a single fan makes a mild rattling noise while running. The problem was noticed during normal campus hours.,Library,Electrical,Low
+130,The campus support team was informed that a single fan makes a mild rattling noise while running. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+131,A complaint was submitted because a single fan makes a mild rattling noise while running. The issue has been reported for resolution.,Auditorium,Electrical,Low
+132,"During a campus inspection, staff found that a single fan makes a mild rattling noise while running. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+133,Students reported that one switch plate is slightly loose but still works. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+134,A maintenance request states that one switch plate is slightly loose but still works. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+135,It has been observed that one switch plate is slightly loose but still works. The problem was noticed during normal campus hours.,Library,Electrical,Low
+136,The campus support team was informed that one switch plate is slightly loose but still works. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+137,A complaint was submitted because one switch plate is slightly loose but still works. The issue has been reported for resolution.,Auditorium,Electrical,Low
+138,"During a campus inspection, staff found that one switch plate is slightly loose but still works. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+139,Students reported that a desk-side socket cover is cracked and needs replacement. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+140,A maintenance request states that a desk-side socket cover is cracked and needs replacement. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+141,It has been observed that a desk-side socket cover is cracked and needs replacement. The problem was noticed during normal campus hours.,Library,Electrical,Low
+142,The campus support team was informed that a desk-side socket cover is cracked and needs replacement. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+143,A complaint was submitted because a desk-side socket cover is cracked and needs replacement. The issue has been reported for resolution.,Auditorium,Electrical,Low
+144,"During a campus inspection, staff found that a desk-side socket cover is cracked and needs replacement. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+145,Students reported that one corridor light is dim compared with the others. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+146,A maintenance request states that one corridor light is dim compared with the others. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+147,It has been observed that one corridor light is dim compared with the others. The problem was noticed during normal campus hours.,Library,Electrical,Low
+148,The campus support team was informed that one corridor light is dim compared with the others. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+149,A complaint was submitted because one corridor light is dim compared with the others. The issue has been reported for resolution.,Auditorium,Electrical,Low
+150,"During a campus inspection, staff found that one corridor light is dim compared with the others. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+151,Students reported that a classroom switch is difficult to press. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+152,A maintenance request states that a classroom switch is difficult to press. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+153,It has been observed that a classroom switch is difficult to press. The problem was noticed during normal campus hours.,Library,Electrical,Low
+154,The campus support team was informed that a classroom switch is difficult to press. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+155,A complaint was submitted because a classroom switch is difficult to press. The issue has been reported for resolution.,Auditorium,Electrical,Low
+156,"During a campus inspection, staff found that a classroom switch is difficult to press. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+157,Students reported that one fan regulator knob is loose. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+158,A maintenance request states that one fan regulator knob is loose. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+159,It has been observed that one fan regulator knob is loose. The problem was noticed during normal campus hours.,Library,Electrical,Low
+160,The campus support team was informed that one fan regulator knob is loose. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+161,A complaint was submitted because one fan regulator knob is loose. The issue has been reported for resolution.,Auditorium,Electrical,Low
+162,"During a campus inspection, staff found that one fan regulator knob is loose. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+163,Students reported that a projector remote battery compartment is damaged. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+164,A maintenance request states that a projector remote battery compartment is damaged. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+165,It has been observed that a projector remote battery compartment is damaged. The problem was noticed during normal campus hours.,Library,Electrical,Low
+166,The campus support team was informed that a projector remote battery compartment is damaged. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+167,A complaint was submitted because a projector remote battery compartment is damaged. The issue has been reported for resolution.,Auditorium,Electrical,Low
+168,"During a campus inspection, staff found that a projector remote battery compartment is damaged. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+169,Students reported that a single study-area lamp does not turn on. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+170,A maintenance request states that a single study-area lamp does not turn on. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+171,It has been observed that a single study-area lamp does not turn on. The problem was noticed during normal campus hours.,Library,Electrical,Low
+172,The campus support team was informed that a single study-area lamp does not turn on. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+173,A complaint was submitted because a single study-area lamp does not turn on. The issue has been reported for resolution.,Auditorium,Electrical,Low
+174,"During a campus inspection, staff found that a single study-area lamp does not turn on. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+175,Students reported that one electrical fixture has a minor cosmetic defect. Please arrange the appropriate maintenance.,Main Building,Electrical,Low
+176,A maintenance request states that one electrical fixture has a minor cosmetic defect. This issue needs attention from the campus team.,Computer Laboratory,Electrical,Low
+177,It has been observed that one electrical fixture has a minor cosmetic defect. The problem was noticed during normal campus hours.,Library,Electrical,Low
+178,The campus support team was informed that one electrical fixture has a minor cosmetic defect. Students are requesting that the issue be addressed.,Science Block,Electrical,Low
+179,A complaint was submitted because one electrical fixture has a minor cosmetic defect. The issue has been reported for resolution.,Auditorium,Electrical,Low
+180,"During a campus inspection, staff found that one electrical fixture has a minor cosmetic defect. Kindly investigate and take suitable action.",Canteen,Electrical,Low
+181,Students reported that a section of the ceiling is collapsing and debris is falling. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+182,A maintenance request states that a section of the ceiling is collapsing and debris is falling. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+183,It has been observed that a section of the ceiling is collapsing and debris is falling. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+184,The campus support team was informed that a section of the ceiling is collapsing and debris is falling. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+185,A complaint was submitted because a section of the ceiling is collapsing and debris is falling. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+186,"During a campus inspection, staff found that a section of the ceiling is collapsing and debris is falling. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+187,Students reported that a large crack in a structural wall is rapidly widening. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+188,A maintenance request states that a large crack in a structural wall is rapidly widening. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+189,It has been observed that a large crack in a structural wall is rapidly widening. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+190,The campus support team was informed that a large crack in a structural wall is rapidly widening. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+191,A complaint was submitted because a large crack in a structural wall is rapidly widening. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+192,"During a campus inspection, staff found that a large crack in a structural wall is rapidly widening. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+193,Students reported that the staircase railing is detached and students could fall. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+194,A maintenance request states that the staircase railing is detached and students could fall. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+195,It has been observed that the staircase railing is detached and students could fall. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+196,The campus support team was informed that the staircase railing is detached and students could fall. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+197,A complaint was submitted because the staircase railing is detached and students could fall. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+198,"During a campus inspection, staff found that the staircase railing is detached and students could fall. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+199,Students reported that a classroom roof has partially collapsed. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+200,A maintenance request states that a classroom roof has partially collapsed. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+201,It has been observed that a classroom roof has partially collapsed. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+202,The campus support team was informed that a classroom roof has partially collapsed. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+203,A complaint was submitted because a classroom roof has partially collapsed. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+204,"During a campus inspection, staff found that a classroom roof has partially collapsed. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+205,Students reported that a damaged balcony barrier creates an immediate fall hazard. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+206,A maintenance request states that a damaged balcony barrier creates an immediate fall hazard. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+207,It has been observed that a damaged balcony barrier creates an immediate fall hazard. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+208,The campus support team was informed that a damaged balcony barrier creates an immediate fall hazard. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+209,A complaint was submitted because a damaged balcony barrier creates an immediate fall hazard. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+210,"During a campus inspection, staff found that a damaged balcony barrier creates an immediate fall hazard. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+211,Students reported that deep structural cracks have appeared in a crowded building. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+212,A maintenance request states that deep structural cracks have appeared in a crowded building. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+213,It has been observed that deep structural cracks have appeared in a crowded building. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+214,The campus support team was informed that deep structural cracks have appeared in a crowded building. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+215,A complaint was submitted because deep structural cracks have appeared in a crowded building. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+216,"During a campus inspection, staff found that deep structural cracks have appeared in a crowded building. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+217,Students reported that a section of the floor has broken open near a busy passage. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+218,A maintenance request states that a section of the floor has broken open near a busy passage. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+219,It has been observed that a section of the floor has broken open near a busy passage. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+220,The campus support team was informed that a section of the floor has broken open near a busy passage. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+221,A complaint was submitted because a section of the floor has broken open near a busy passage. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+222,"During a campus inspection, staff found that a section of the floor has broken open near a busy passage. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+223,Students reported that a heavy ceiling panel is hanging loose above student seating. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+224,A maintenance request states that a heavy ceiling panel is hanging loose above student seating. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+225,It has been observed that a heavy ceiling panel is hanging loose above student seating. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+226,The campus support team was informed that a heavy ceiling panel is hanging loose above student seating. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+227,A complaint was submitted because a heavy ceiling panel is hanging loose above student seating. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+228,"During a campus inspection, staff found that a heavy ceiling panel is hanging loose above student seating. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+229,Students reported that the main entrance structure is unstable and unsafe. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+230,A maintenance request states that the main entrance structure is unstable and unsafe. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+231,It has been observed that the main entrance structure is unstable and unsafe. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+232,The campus support team was informed that the main entrance structure is unstable and unsafe. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+233,A complaint was submitted because the main entrance structure is unstable and unsafe. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+234,"During a campus inspection, staff found that the main entrance structure is unstable and unsafe. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+235,Students reported that a large piece of damaged masonry is at risk of falling. Please arrange the appropriate maintenance.,Main Building,Infrastructure,High
+236,A maintenance request states that a large piece of damaged masonry is at risk of falling. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,High
+237,It has been observed that a large piece of damaged masonry is at risk of falling. The problem was noticed during normal campus hours.,Library,Infrastructure,High
+238,The campus support team was informed that a large piece of damaged masonry is at risk of falling. Students are requesting that the issue be addressed.,Science Block,Infrastructure,High
+239,A complaint was submitted because a large piece of damaged masonry is at risk of falling. The issue has been reported for resolution.,Auditorium,Infrastructure,High
+240,"During a campus inspection, staff found that a large piece of damaged masonry is at risk of falling. Kindly investigate and take suitable action.",Canteen,Infrastructure,High
+241,Students reported that several classroom benches are broken and cannot be used. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+242,A maintenance request states that several classroom benches are broken and cannot be used. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+243,It has been observed that several classroom benches are broken and cannot be used. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+244,The campus support team was informed that several classroom benches are broken and cannot be used. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+245,A complaint was submitted because several classroom benches are broken and cannot be used. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+246,"During a campus inspection, staff found that several classroom benches are broken and cannot be used. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+247,Students reported that the classroom door does not close properly. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+248,A maintenance request states that the classroom door does not close properly. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+249,It has been observed that the classroom door does not close properly. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+250,The campus support team was informed that the classroom door does not close properly. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+251,A complaint was submitted because the classroom door does not close properly. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+252,"During a campus inspection, staff found that the classroom door does not close properly. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+253,Students reported that water damage has made part of the corridor flooring uneven. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+254,A maintenance request states that water damage has made part of the corridor flooring uneven. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+255,It has been observed that water damage has made part of the corridor flooring uneven. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+256,The campus support team was informed that water damage has made part of the corridor flooring uneven. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+257,A complaint was submitted because water damage has made part of the corridor flooring uneven. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+258,"During a campus inspection, staff found that water damage has made part of the corridor flooring uneven. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+259,Students reported that multiple desks in the lecture hall need repair. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+260,A maintenance request states that multiple desks in the lecture hall need repair. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+261,It has been observed that multiple desks in the lecture hall need repair. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+262,The campus support team was informed that multiple desks in the lecture hall need repair. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+263,A complaint was submitted because multiple desks in the lecture hall need repair. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+264,"During a campus inspection, staff found that multiple desks in the lecture hall need repair. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+265,Students reported that the library window is broken and affecting the study area. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+266,A maintenance request states that the library window is broken and affecting the study area. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+267,It has been observed that the library window is broken and affecting the study area. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+268,The campus support team was informed that the library window is broken and affecting the study area. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+269,A complaint was submitted because the library window is broken and affecting the study area. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+270,"During a campus inspection, staff found that the library window is broken and affecting the study area. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+271,Students reported that a classroom ceiling leaks during ordinary rainfall. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+272,A maintenance request states that a classroom ceiling leaks during ordinary rainfall. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+273,It has been observed that a classroom ceiling leaks during ordinary rainfall. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+274,The campus support team was informed that a classroom ceiling leaks during ordinary rainfall. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+275,A complaint was submitted because a classroom ceiling leaks during ordinary rainfall. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+276,"During a campus inspection, staff found that a classroom ceiling leaks during ordinary rainfall. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+277,Students reported that the auditorium stage steps are damaged and difficult to use. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+278,A maintenance request states that the auditorium stage steps are damaged and difficult to use. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+279,It has been observed that the auditorium stage steps are damaged and difficult to use. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+280,The campus support team was informed that the auditorium stage steps are damaged and difficult to use. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+281,A complaint was submitted because the auditorium stage steps are damaged and difficult to use. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+282,"During a campus inspection, staff found that the auditorium stage steps are damaged and difficult to use. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+283,Students reported that several chairs in the computer laboratory are unusable. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+284,A maintenance request states that several chairs in the computer laboratory are unusable. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+285,It has been observed that several chairs in the computer laboratory are unusable. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+286,The campus support team was informed that several chairs in the computer laboratory are unusable. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+287,A complaint was submitted because several chairs in the computer laboratory are unusable. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+288,"During a campus inspection, staff found that several chairs in the computer laboratory are unusable. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+289,Students reported that the corridor handrail is loose but still attached. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+290,A maintenance request states that the corridor handrail is loose but still attached. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+291,It has been observed that the corridor handrail is loose but still attached. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+292,The campus support team was informed that the corridor handrail is loose but still attached. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+293,A complaint was submitted because the corridor handrail is loose but still attached. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+294,"During a campus inspection, staff found that the corridor handrail is loose but still attached. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+295,Students reported that a classroom wall has a large area of damaged plaster. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Medium
+296,A maintenance request states that a classroom wall has a large area of damaged plaster. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Medium
+297,It has been observed that a classroom wall has a large area of damaged plaster. The problem was noticed during normal campus hours.,Library,Infrastructure,Medium
+298,The campus support team was informed that a classroom wall has a large area of damaged plaster. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Medium
+299,A complaint was submitted because a classroom wall has a large area of damaged plaster. The issue has been reported for resolution.,Auditorium,Infrastructure,Medium
+300,"During a campus inspection, staff found that a classroom wall has a large area of damaged plaster. Kindly investigate and take suitable action.",Canteen,Infrastructure,Medium
+301,Students reported that one desk has a small scratch on its surface. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+302,A maintenance request states that one desk has a small scratch on its surface. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+303,It has been observed that one desk has a small scratch on its surface. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+304,The campus support team was informed that one desk has a small scratch on its surface. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+305,A complaint was submitted because one desk has a small scratch on its surface. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+306,"During a campus inspection, staff found that one desk has a small scratch on its surface. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+307,Students reported that a classroom chair has a slightly loose screw. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+308,A maintenance request states that a classroom chair has a slightly loose screw. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+309,It has been observed that a classroom chair has a slightly loose screw. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+310,The campus support team was informed that a classroom chair has a slightly loose screw. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+311,A complaint was submitted because a classroom chair has a slightly loose screw. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+312,"During a campus inspection, staff found that a classroom chair has a slightly loose screw. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+313,Students reported that a door handle is stiff but the door still works. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+314,A maintenance request states that a door handle is stiff but the door still works. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+315,It has been observed that a door handle is stiff but the door still works. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+316,The campus support team was informed that a door handle is stiff but the door still works. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+317,A complaint was submitted because a door handle is stiff but the door still works. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+318,"During a campus inspection, staff found that a door handle is stiff but the door still works. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+319,Students reported that one tile has a minor crack away from the main walkway. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+320,A maintenance request states that one tile has a minor crack away from the main walkway. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+321,It has been observed that one tile has a minor crack away from the main walkway. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+322,The campus support team was informed that one tile has a minor crack away from the main walkway. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+323,A complaint was submitted because one tile has a minor crack away from the main walkway. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+324,"During a campus inspection, staff found that one tile has a minor crack away from the main walkway. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+325,Students reported that a noticeboard frame is slightly loose. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+326,A maintenance request states that a noticeboard frame is slightly loose. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+327,It has been observed that a noticeboard frame is slightly loose. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+328,The campus support team was informed that a noticeboard frame is slightly loose. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+329,A complaint was submitted because a noticeboard frame is slightly loose. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+330,"During a campus inspection, staff found that a noticeboard frame is slightly loose. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+331,Students reported that a desk drawer is difficult to open. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+332,A maintenance request states that a desk drawer is difficult to open. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+333,It has been observed that a desk drawer is difficult to open. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+334,The campus support team was informed that a desk drawer is difficult to open. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+335,A complaint was submitted because a desk drawer is difficult to open. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+336,"During a campus inspection, staff found that a desk drawer is difficult to open. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+337,Students reported that one classroom curtain rod is bent. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+338,A maintenance request states that one classroom curtain rod is bent. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+339,It has been observed that one classroom curtain rod is bent. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+340,The campus support team was informed that one classroom curtain rod is bent. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+341,A complaint was submitted because one classroom curtain rod is bent. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+342,"During a campus inspection, staff found that one classroom curtain rod is bent. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+343,Students reported that a small patch of paint is peeling from a wall. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+344,A maintenance request states that a small patch of paint is peeling from a wall. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+345,It has been observed that a small patch of paint is peeling from a wall. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+346,The campus support team was informed that a small patch of paint is peeling from a wall. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+347,A complaint was submitted because a small patch of paint is peeling from a wall. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+348,"During a campus inspection, staff found that a small patch of paint is peeling from a wall. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+349,Students reported that a chair has a minor cosmetic defect. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+350,A maintenance request states that a chair has a minor cosmetic defect. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+351,It has been observed that a chair has a minor cosmetic defect. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+352,The campus support team was informed that a chair has a minor cosmetic defect. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+353,A complaint was submitted because a chair has a minor cosmetic defect. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+354,"During a campus inspection, staff found that a chair has a minor cosmetic defect. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+355,Students reported that a cupboard hinge makes noise when opened. Please arrange the appropriate maintenance.,Main Building,Infrastructure,Low
+356,A maintenance request states that a cupboard hinge makes noise when opened. This issue needs attention from the campus team.,Computer Laboratory,Infrastructure,Low
+357,It has been observed that a cupboard hinge makes noise when opened. The problem was noticed during normal campus hours.,Library,Infrastructure,Low
+358,The campus support team was informed that a cupboard hinge makes noise when opened. Students are requesting that the issue be addressed.,Science Block,Infrastructure,Low
+359,A complaint was submitted because a cupboard hinge makes noise when opened. The issue has been reported for resolution.,Auditorium,Infrastructure,Low
+360,"During a campus inspection, staff found that a cupboard hinge makes noise when opened. Kindly investigate and take suitable action.",Canteen,Infrastructure,Low
+361,Students reported that raw sewage is overflowing into a crowded student passage. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+362,A maintenance request states that raw sewage is overflowing into a crowded student passage. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+363,It has been observed that raw sewage is overflowing into a crowded student passage. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+364,The campus support team was informed that raw sewage is overflowing into a crowded student passage. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+365,A complaint was submitted because raw sewage is overflowing into a crowded student passage. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+366,"During a campus inspection, staff found that raw sewage is overflowing into a crowded student passage. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+367,Students reported that a large chemical spill has made a shared area unsafe. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+368,A maintenance request states that a large chemical spill has made a shared area unsafe. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+369,It has been observed that a large chemical spill has made a shared area unsafe. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+370,The campus support team was informed that a large chemical spill has made a shared area unsafe. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+371,A complaint was submitted because a large chemical spill has made a shared area unsafe. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+372,"During a campus inspection, staff found that a large chemical spill has made a shared area unsafe. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+373,Students reported that contaminated waste is accumulating beside the drinking water area. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+374,A maintenance request states that contaminated waste is accumulating beside the drinking water area. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+375,It has been observed that contaminated waste is accumulating beside the drinking water area. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+376,The campus support team was informed that contaminated waste is accumulating beside the drinking water area. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+377,A complaint was submitted because contaminated waste is accumulating beside the drinking water area. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+378,"During a campus inspection, staff found that contaminated waste is accumulating beside the drinking water area. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+379,Students reported that multiple washrooms are overflowing and creating a serious hygiene hazard. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+380,A maintenance request states that multiple washrooms are overflowing and creating a serious hygiene hazard. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+381,It has been observed that multiple washrooms are overflowing and creating a serious hygiene hazard. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+382,The campus support team was informed that multiple washrooms are overflowing and creating a serious hygiene hazard. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+383,A complaint was submitted because multiple washrooms are overflowing and creating a serious hygiene hazard. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+384,"During a campus inspection, staff found that multiple washrooms are overflowing and creating a serious hygiene hazard. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+385,Students reported that rotting waste is attracting pests across a food preparation area. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+386,A maintenance request states that rotting waste is attracting pests across a food preparation area. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+387,It has been observed that rotting waste is attracting pests across a food preparation area. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+388,The campus support team was informed that rotting waste is attracting pests across a food preparation area. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+389,A complaint was submitted because rotting waste is attracting pests across a food preparation area. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+390,"During a campus inspection, staff found that rotting waste is attracting pests across a food preparation area. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+391,Students reported that a blocked sewage drain is flooding a heavily used building. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+392,A maintenance request states that a blocked sewage drain is flooding a heavily used building. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+393,It has been observed that a blocked sewage drain is flooding a heavily used building. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+394,The campus support team was informed that a blocked sewage drain is flooding a heavily used building. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+395,A complaint was submitted because a blocked sewage drain is flooding a heavily used building. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+396,"During a campus inspection, staff found that a blocked sewage drain is flooding a heavily used building. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+397,Students reported that an unsafe waste spill is spreading through a busy corridor. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+398,A maintenance request states that an unsafe waste spill is spreading through a busy corridor. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+399,It has been observed that an unsafe waste spill is spreading through a busy corridor. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+400,The campus support team was informed that an unsafe waste spill is spreading through a busy corridor. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+401,A complaint was submitted because an unsafe waste spill is spreading through a busy corridor. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+402,"During a campus inspection, staff found that an unsafe waste spill is spreading through a busy corridor. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+403,Students reported that animal waste is contaminating a shared indoor student area. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+404,A maintenance request states that animal waste is contaminating a shared indoor student area. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+405,It has been observed that animal waste is contaminating a shared indoor student area. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+406,The campus support team was informed that animal waste is contaminating a shared indoor student area. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+407,A complaint was submitted because animal waste is contaminating a shared indoor student area. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+408,"During a campus inspection, staff found that animal waste is contaminating a shared indoor student area. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+409,Students reported that a severe sanitation failure is affecting several floors. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+410,A maintenance request states that a severe sanitation failure is affecting several floors. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+411,It has been observed that a severe sanitation failure is affecting several floors. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+412,The campus support team was informed that a severe sanitation failure is affecting several floors. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+413,A complaint was submitted because a severe sanitation failure is affecting several floors. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+414,"During a campus inspection, staff found that a severe sanitation failure is affecting several floors. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+415,Students reported that uncollected hazardous waste is accessible to students. Please arrange the appropriate maintenance.,Main Building,Cleanliness,High
+416,A maintenance request states that uncollected hazardous waste is accessible to students. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,High
+417,It has been observed that uncollected hazardous waste is accessible to students. The problem was noticed during normal campus hours.,Library,Cleanliness,High
+418,The campus support team was informed that uncollected hazardous waste is accessible to students. Students are requesting that the issue be addressed.,Science Block,Cleanliness,High
+419,A complaint was submitted because uncollected hazardous waste is accessible to students. The issue has been reported for resolution.,Auditorium,Cleanliness,High
+420,"During a campus inspection, staff found that uncollected hazardous waste is accessible to students. Kindly investigate and take suitable action.",Canteen,Cleanliness,High
+421,Students reported that several washrooms have not been cleaned and are unhygienic. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+422,A maintenance request states that several washrooms have not been cleaned and are unhygienic. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+423,It has been observed that several washrooms have not been cleaned and are unhygienic. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+424,The campus support team was informed that several washrooms have not been cleaned and are unhygienic. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+425,A complaint was submitted because several washrooms have not been cleaned and are unhygienic. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+426,"During a campus inspection, staff found that several washrooms have not been cleaned and are unhygienic. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+427,Students reported that garbage bins are overflowing in a busy common area. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+428,A maintenance request states that garbage bins are overflowing in a busy common area. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+429,It has been observed that garbage bins are overflowing in a busy common area. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+430,The campus support team was informed that garbage bins are overflowing in a busy common area. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+431,A complaint was submitted because garbage bins are overflowing in a busy common area. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+432,"During a campus inspection, staff found that garbage bins are overflowing in a busy common area. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+433,Students reported that the classroom floor is dirty after repeated use. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+434,A maintenance request states that the classroom floor is dirty after repeated use. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+435,It has been observed that the classroom floor is dirty after repeated use. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+436,The campus support team was informed that the classroom floor is dirty after repeated use. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+437,A complaint was submitted because the classroom floor is dirty after repeated use. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+438,"During a campus inspection, staff found that the classroom floor is dirty after repeated use. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+439,Students reported that food waste has been left around the canteen seating. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+440,A maintenance request states that food waste has been left around the canteen seating. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+441,It has been observed that food waste has been left around the canteen seating. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+442,The campus support team was informed that food waste has been left around the canteen seating. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+443,A complaint was submitted because food waste has been left around the canteen seating. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+444,"During a campus inspection, staff found that food waste has been left around the canteen seating. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+445,Students reported that the library study area has not been cleaned today. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+446,A maintenance request states that the library study area has not been cleaned today. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+447,It has been observed that the library study area has not been cleaned today. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+448,The campus support team was informed that the library study area has not been cleaned today. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+449,A complaint was submitted because the library study area has not been cleaned today. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+450,"During a campus inspection, staff found that the library study area has not been cleaned today. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+451,Students reported that multiple corridors need sweeping and mopping. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+452,A maintenance request states that multiple corridors need sweeping and mopping. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+453,It has been observed that multiple corridors need sweeping and mopping. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+454,The campus support team was informed that multiple corridors need sweeping and mopping. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+455,A complaint was submitted because multiple corridors need sweeping and mopping. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+456,"During a campus inspection, staff found that multiple corridors need sweeping and mopping. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+457,Students reported that washroom supplies and routine cleaning are not being maintained. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+458,A maintenance request states that washroom supplies and routine cleaning are not being maintained. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+459,It has been observed that washroom supplies and routine cleaning are not being maintained. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+460,The campus support team was informed that washroom supplies and routine cleaning are not being maintained. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+461,A complaint was submitted because washroom supplies and routine cleaning are not being maintained. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+462,"During a campus inspection, staff found that washroom supplies and routine cleaning are not being maintained. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+463,Students reported that spilled food has not been cleaned from a shared area. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+464,A maintenance request states that spilled food has not been cleaned from a shared area. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+465,It has been observed that spilled food has not been cleaned from a shared area. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+466,The campus support team was informed that spilled food has not been cleaned from a shared area. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+467,A complaint was submitted because spilled food has not been cleaned from a shared area. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+468,"During a campus inspection, staff found that spilled food has not been cleaned from a shared area. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+469,Students reported that garbage is accumulating near the building entrance. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+470,A maintenance request states that garbage is accumulating near the building entrance. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+471,It has been observed that garbage is accumulating near the building entrance. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+472,The campus support team was informed that garbage is accumulating near the building entrance. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+473,A complaint was submitted because garbage is accumulating near the building entrance. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+474,"During a campus inspection, staff found that garbage is accumulating near the building entrance. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+475,Students reported that the auditorium is dirty after an event. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Medium
+476,A maintenance request states that the auditorium is dirty after an event. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Medium
+477,It has been observed that the auditorium is dirty after an event. The problem was noticed during normal campus hours.,Library,Cleanliness,Medium
+478,The campus support team was informed that the auditorium is dirty after an event. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Medium
+479,A complaint was submitted because the auditorium is dirty after an event. The issue has been reported for resolution.,Auditorium,Cleanliness,Medium
+480,"During a campus inspection, staff found that the auditorium is dirty after an event. Kindly investigate and take suitable action.",Canteen,Cleanliness,Medium
+481,Students reported that a small amount of dust is visible on one classroom desk. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+482,A maintenance request states that a small amount of dust is visible on one classroom desk. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+483,It has been observed that a small amount of dust is visible on one classroom desk. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+484,The campus support team was informed that a small amount of dust is visible on one classroom desk. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+485,A complaint was submitted because a small amount of dust is visible on one classroom desk. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+486,"During a campus inspection, staff found that a small amount of dust is visible on one classroom desk. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+487,Students reported that one waste bin is nearly full but not overflowing. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+488,A maintenance request states that one waste bin is nearly full but not overflowing. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+489,It has been observed that one waste bin is nearly full but not overflowing. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+490,The campus support team was informed that one waste bin is nearly full but not overflowing. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+491,A complaint was submitted because one waste bin is nearly full but not overflowing. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+492,"During a campus inspection, staff found that one waste bin is nearly full but not overflowing. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+493,Students reported that a small paper wrapper is lying near a classroom seat. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+494,A maintenance request states that a small paper wrapper is lying near a classroom seat. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+495,It has been observed that a small paper wrapper is lying near a classroom seat. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+496,The campus support team was informed that a small paper wrapper is lying near a classroom seat. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+497,A complaint was submitted because a small paper wrapper is lying near a classroom seat. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+498,"During a campus inspection, staff found that a small paper wrapper is lying near a classroom seat. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+499,Students reported that a window sill needs routine dusting. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+500,A maintenance request states that a window sill needs routine dusting. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+501,It has been observed that a window sill needs routine dusting. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+502,The campus support team was informed that a window sill needs routine dusting. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+503,A complaint was submitted because a window sill needs routine dusting. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+504,"During a campus inspection, staff found that a window sill needs routine dusting. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+505,Students reported that a few dry leaves are present near an outdoor entrance. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+506,A maintenance request states that a few dry leaves are present near an outdoor entrance. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+507,It has been observed that a few dry leaves are present near an outdoor entrance. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+508,The campus support team was informed that a few dry leaves are present near an outdoor entrance. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+509,A complaint was submitted because a few dry leaves are present near an outdoor entrance. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+510,"During a campus inspection, staff found that a few dry leaves are present near an outdoor entrance. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+511,Students reported that one table has minor stains that need wiping. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+512,A maintenance request states that one table has minor stains that need wiping. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+513,It has been observed that one table has minor stains that need wiping. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+514,The campus support team was informed that one table has minor stains that need wiping. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+515,A complaint was submitted because one table has minor stains that need wiping. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+516,"During a campus inspection, staff found that one table has minor stains that need wiping. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+517,Students reported that a small patch of dust is visible on a shelf. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+518,A maintenance request states that a small patch of dust is visible on a shelf. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+519,It has been observed that a small patch of dust is visible on a shelf. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+520,The campus support team was informed that a small patch of dust is visible on a shelf. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+521,A complaint was submitted because a small patch of dust is visible on a shelf. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+522,"During a campus inspection, staff found that a small patch of dust is visible on a shelf. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+523,Students reported that a single chair needs routine cleaning. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+524,A maintenance request states that a single chair needs routine cleaning. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+525,It has been observed that a single chair needs routine cleaning. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+526,The campus support team was informed that a single chair needs routine cleaning. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+527,A complaint was submitted because a single chair needs routine cleaning. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+528,"During a campus inspection, staff found that a single chair needs routine cleaning. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+529,Students reported that a noticeboard has a little dust on its frame. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+530,A maintenance request states that a noticeboard has a little dust on its frame. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+531,It has been observed that a noticeboard has a little dust on its frame. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+532,The campus support team was informed that a noticeboard has a little dust on its frame. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+533,A complaint was submitted because a noticeboard has a little dust on its frame. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+534,"During a campus inspection, staff found that a noticeboard has a little dust on its frame. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+535,Students reported that a small piece of paper is lying in an otherwise clean corridor. Please arrange the appropriate maintenance.,Main Building,Cleanliness,Low
+536,A maintenance request states that a small piece of paper is lying in an otherwise clean corridor. This issue needs attention from the campus team.,Computer Laboratory,Cleanliness,Low
+537,It has been observed that a small piece of paper is lying in an otherwise clean corridor. The problem was noticed during normal campus hours.,Library,Cleanliness,Low
+538,The campus support team was informed that a small piece of paper is lying in an otherwise clean corridor. Students are requesting that the issue be addressed.,Science Block,Cleanliness,Low
+539,A complaint was submitted because a small piece of paper is lying in an otherwise clean corridor. The issue has been reported for resolution.,Auditorium,Cleanliness,Low
+540,"During a campus inspection, staff found that a small piece of paper is lying in an otherwise clean corridor. Kindly investigate and take suitable action.",Canteen,Cleanliness,Low
+541,Students reported that no drinking water is available anywhere in the main academic building. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+542,A maintenance request states that no drinking water is available anywhere in the main academic building. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+543,It has been observed that no drinking water is available anywhere in the main academic building. The problem was noticed during normal campus hours.,Library,Water Supply,High
+544,The campus support team was informed that no drinking water is available anywhere in the main academic building. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+545,A complaint was submitted because no drinking water is available anywhere in the main academic building. The issue has been reported for resolution.,Auditorium,Water Supply,High
+546,"During a campus inspection, staff found that no drinking water is available anywhere in the main academic building. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+547,Students reported that a major pipe has burst and is flooding an electrical-adjacent area. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+548,A maintenance request states that a major pipe has burst and is flooding an electrical-adjacent area. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+549,It has been observed that a major pipe has burst and is flooding an electrical-adjacent area. The problem was noticed during normal campus hours.,Library,Water Supply,High
+550,The campus support team was informed that a major pipe has burst and is flooding an electrical-adjacent area. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+551,A complaint was submitted because a major pipe has burst and is flooding an electrical-adjacent area. The issue has been reported for resolution.,Auditorium,Water Supply,High
+552,"During a campus inspection, staff found that a major pipe has burst and is flooding an electrical-adjacent area. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+553,Students reported that the building water supply has completely failed during college hours. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+554,A maintenance request states that the building water supply has completely failed during college hours. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+555,It has been observed that the building water supply has completely failed during college hours. The problem was noticed during normal campus hours.,Library,Water Supply,High
+556,The campus support team was informed that the building water supply has completely failed during college hours. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+557,A complaint was submitted because the building water supply has completely failed during college hours. The issue has been reported for resolution.,Auditorium,Water Supply,High
+558,"During a campus inspection, staff found that the building water supply has completely failed during college hours. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+559,Students reported that water from a damaged pipe is flooding several occupied rooms. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+560,A maintenance request states that water from a damaged pipe is flooding several occupied rooms. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+561,It has been observed that water from a damaged pipe is flooding several occupied rooms. The problem was noticed during normal campus hours.,Library,Water Supply,High
+562,The campus support team was informed that water from a damaged pipe is flooding several occupied rooms. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+563,A complaint was submitted because water from a damaged pipe is flooding several occupied rooms. The issue has been reported for resolution.,Auditorium,Water Supply,High
+564,"During a campus inspection, staff found that water from a damaged pipe is flooding several occupied rooms. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+565,Students reported that a major plumbing failure has contaminated the building water supply. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+566,A maintenance request states that a major plumbing failure has contaminated the building water supply. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+567,It has been observed that a major plumbing failure has contaminated the building water supply. The problem was noticed during normal campus hours.,Library,Water Supply,High
+568,The campus support team was informed that a major plumbing failure has contaminated the building water supply. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+569,A complaint was submitted because a major plumbing failure has contaminated the building water supply. The issue has been reported for resolution.,Auditorium,Water Supply,High
+570,"During a campus inspection, staff found that a major plumbing failure has contaminated the building water supply. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+571,Students reported that no water is reaching multiple floors and washrooms are unusable. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+572,A maintenance request states that no water is reaching multiple floors and washrooms are unusable. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+573,It has been observed that no water is reaching multiple floors and washrooms are unusable. The problem was noticed during normal campus hours.,Library,Water Supply,High
+574,The campus support team was informed that no water is reaching multiple floors and washrooms are unusable. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+575,A complaint was submitted because no water is reaching multiple floors and washrooms are unusable. The issue has been reported for resolution.,Auditorium,Water Supply,High
+576,"During a campus inspection, staff found that no water is reaching multiple floors and washrooms are unusable. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+577,Students reported that a burst main water line is causing extensive flooding. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+578,A maintenance request states that a burst main water line is causing extensive flooding. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+579,It has been observed that a burst main water line is causing extensive flooding. The problem was noticed during normal campus hours.,Library,Water Supply,High
+580,The campus support team was informed that a burst main water line is causing extensive flooding. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+581,A complaint was submitted because a burst main water line is causing extensive flooding. The issue has been reported for resolution.,Auditorium,Water Supply,High
+582,"During a campus inspection, staff found that a burst main water line is causing extensive flooding. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+583,Students reported that students have no access to safe drinking water across the block. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+584,A maintenance request states that students have no access to safe drinking water across the block. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+585,It has been observed that students have no access to safe drinking water across the block. The problem was noticed during normal campus hours.,Library,Water Supply,High
+586,The campus support team was informed that students have no access to safe drinking water across the block. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+587,A complaint was submitted because students have no access to safe drinking water across the block. The issue has been reported for resolution.,Auditorium,Water Supply,High
+588,"During a campus inspection, staff found that students have no access to safe drinking water across the block. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+589,Students reported that a severe water supply failure has disrupted the entire building. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+590,A maintenance request states that a severe water supply failure has disrupted the entire building. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+591,It has been observed that a severe water supply failure has disrupted the entire building. The problem was noticed during normal campus hours.,Library,Water Supply,High
+592,The campus support team was informed that a severe water supply failure has disrupted the entire building. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+593,A complaint was submitted because a severe water supply failure has disrupted the entire building. The issue has been reported for resolution.,Auditorium,Water Supply,High
+594,"During a campus inspection, staff found that a severe water supply failure has disrupted the entire building. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+595,Students reported that contaminated water is flowing from drinking water outlets. Please arrange the appropriate maintenance.,Main Building,Water Supply,High
+596,A maintenance request states that contaminated water is flowing from drinking water outlets. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,High
+597,It has been observed that contaminated water is flowing from drinking water outlets. The problem was noticed during normal campus hours.,Library,Water Supply,High
+598,The campus support team was informed that contaminated water is flowing from drinking water outlets. Students are requesting that the issue be addressed.,Science Block,Water Supply,High
+599,A complaint was submitted because contaminated water is flowing from drinking water outlets. The issue has been reported for resolution.,Auditorium,Water Supply,High
+600,"During a campus inspection, staff found that contaminated water is flowing from drinking water outlets. Kindly investigate and take suitable action.",Canteen,Water Supply,High
+601,Students reported that a drinking water tap is not working on one floor. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+602,A maintenance request states that a drinking water tap is not working on one floor. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+603,It has been observed that a drinking water tap is not working on one floor. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+604,The campus support team was informed that a drinking water tap is not working on one floor. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+605,A complaint was submitted because a drinking water tap is not working on one floor. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+606,"During a campus inspection, staff found that a drinking water tap is not working on one floor. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+607,Students reported that several washroom taps have low water pressure. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+608,A maintenance request states that several washroom taps have low water pressure. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+609,It has been observed that several washroom taps have low water pressure. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+610,The campus support team was informed that several washroom taps have low water pressure. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+611,A complaint was submitted because several washroom taps have low water pressure. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+612,"During a campus inspection, staff found that several washroom taps have low water pressure. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+613,Students reported that a pipe is leaking continuously near the classroom corridor. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+614,A maintenance request states that a pipe is leaking continuously near the classroom corridor. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+615,It has been observed that a pipe is leaking continuously near the classroom corridor. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+616,The campus support team was informed that a pipe is leaking continuously near the classroom corridor. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+617,A complaint was submitted because a pipe is leaking continuously near the classroom corridor. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+618,"During a campus inspection, staff found that a pipe is leaking continuously near the classroom corridor. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+619,Students reported that the water cooler is not dispensing water in the library. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+620,A maintenance request states that the water cooler is not dispensing water in the library. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+621,It has been observed that the water cooler is not dispensing water in the library. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+622,The campus support team was informed that the water cooler is not dispensing water in the library. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+623,A complaint was submitted because the water cooler is not dispensing water in the library. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+624,"During a campus inspection, staff found that the water cooler is not dispensing water in the library. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+625,Students reported that water supply is unavailable in one section of the building. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+626,A maintenance request states that water supply is unavailable in one section of the building. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+627,It has been observed that water supply is unavailable in one section of the building. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+628,The campus support team was informed that water supply is unavailable in one section of the building. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+629,A complaint was submitted because water supply is unavailable in one section of the building. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+630,"During a campus inspection, staff found that water supply is unavailable in one section of the building. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+631,Students reported that a washroom flush system is not working properly. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+632,A maintenance request states that a washroom flush system is not working properly. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+633,It has been observed that a washroom flush system is not working properly. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+634,The campus support team was informed that a washroom flush system is not working properly. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+635,A complaint was submitted because a washroom flush system is not working properly. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+636,"During a campus inspection, staff found that a washroom flush system is not working properly. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+637,Students reported that a leaking tap is causing water to collect on the floor. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+638,A maintenance request states that a leaking tap is causing water to collect on the floor. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+639,It has been observed that a leaking tap is causing water to collect on the floor. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+640,The campus support team was informed that a leaking tap is causing water to collect on the floor. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+641,A complaint was submitted because a leaking tap is causing water to collect on the floor. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+642,"During a campus inspection, staff found that a leaking tap is causing water to collect on the floor. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+643,Students reported that the canteen water connection is frequently interrupted. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+644,A maintenance request states that the canteen water connection is frequently interrupted. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+645,It has been observed that the canteen water connection is frequently interrupted. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+646,The campus support team was informed that the canteen water connection is frequently interrupted. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+647,A complaint was submitted because the canteen water connection is frequently interrupted. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+648,"During a campus inspection, staff found that the canteen water connection is frequently interrupted. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+649,Students reported that multiple taps need plumbing repair in the science block. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+650,A maintenance request states that multiple taps need plumbing repair in the science block. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+651,It has been observed that multiple taps need plumbing repair in the science block. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+652,The campus support team was informed that multiple taps need plumbing repair in the science block. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+653,A complaint was submitted because multiple taps need plumbing repair in the science block. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+654,"During a campus inspection, staff found that multiple taps need plumbing repair in the science block. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+655,Students reported that the overhead tank is not supplying water to one floor. Please arrange the appropriate maintenance.,Main Building,Water Supply,Medium
+656,A maintenance request states that the overhead tank is not supplying water to one floor. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Medium
+657,It has been observed that the overhead tank is not supplying water to one floor. The problem was noticed during normal campus hours.,Library,Water Supply,Medium
+658,The campus support team was informed that the overhead tank is not supplying water to one floor. Students are requesting that the issue be addressed.,Science Block,Water Supply,Medium
+659,A complaint was submitted because the overhead tank is not supplying water to one floor. The issue has been reported for resolution.,Auditorium,Water Supply,Medium
+660,"During a campus inspection, staff found that the overhead tank is not supplying water to one floor. Kindly investigate and take suitable action.",Canteen,Water Supply,Medium
+661,Students reported that one tap drips slowly when it is turned off. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+662,A maintenance request states that one tap drips slowly when it is turned off. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+663,It has been observed that one tap drips slowly when it is turned off. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+664,The campus support team was informed that one tap drips slowly when it is turned off. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+665,A complaint was submitted because one tap drips slowly when it is turned off. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+666,"During a campus inspection, staff found that one tap drips slowly when it is turned off. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+667,Students reported that a water cooler button is slightly loose but still works. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+668,A maintenance request states that a water cooler button is slightly loose but still works. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+669,It has been observed that a water cooler button is slightly loose but still works. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+670,The campus support team was informed that a water cooler button is slightly loose but still works. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+671,A complaint was submitted because a water cooler button is slightly loose but still works. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+672,"During a campus inspection, staff found that a water cooler button is slightly loose but still works. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+673,Students reported that a minor leak is visible beneath one washbasin. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+674,A maintenance request states that a minor leak is visible beneath one washbasin. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+675,It has been observed that a minor leak is visible beneath one washbasin. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+676,The campus support team was informed that a minor leak is visible beneath one washbasin. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+677,A complaint was submitted because a minor leak is visible beneath one washbasin. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+678,"During a campus inspection, staff found that a minor leak is visible beneath one washbasin. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+679,Students reported that one drinking water outlet has a loose label. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+680,A maintenance request states that one drinking water outlet has a loose label. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+681,It has been observed that one drinking water outlet has a loose label. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+682,The campus support team was informed that one drinking water outlet has a loose label. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+683,A complaint was submitted because one drinking water outlet has a loose label. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+684,"During a campus inspection, staff found that one drinking water outlet has a loose label. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+685,Students reported that a tap handle is stiff but water still flows. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+686,A maintenance request states that a tap handle is stiff but water still flows. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+687,It has been observed that a tap handle is stiff but water still flows. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+688,The campus support team was informed that a tap handle is stiff but water still flows. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+689,A complaint was submitted because a tap handle is stiff but water still flows. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+690,"During a campus inspection, staff found that a tap handle is stiff but water still flows. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+691,Students reported that a small amount of water collects under a cooler tray. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+692,A maintenance request states that a small amount of water collects under a cooler tray. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+693,It has been observed that a small amount of water collects under a cooler tray. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+694,The campus support team was informed that a small amount of water collects under a cooler tray. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+695,A complaint was submitted because a small amount of water collects under a cooler tray. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+696,"During a campus inspection, staff found that a small amount of water collects under a cooler tray. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+697,Students reported that one washbasin drain is slow but not blocked. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+698,A maintenance request states that one washbasin drain is slow but not blocked. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+699,It has been observed that one washbasin drain is slow but not blocked. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+700,The campus support team was informed that one washbasin drain is slow but not blocked. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+701,A complaint was submitted because one washbasin drain is slow but not blocked. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+702,"During a campus inspection, staff found that one washbasin drain is slow but not blocked. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+703,Students reported that a water dispenser needs routine cleaning. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+704,A maintenance request states that a water dispenser needs routine cleaning. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+705,It has been observed that a water dispenser needs routine cleaning. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+706,The campus support team was informed that a water dispenser needs routine cleaning. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+707,A complaint was submitted because a water dispenser needs routine cleaning. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+708,"During a campus inspection, staff found that a water dispenser needs routine cleaning. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+709,Students reported that a single tap takes extra effort to close. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+710,A maintenance request states that a single tap takes extra effort to close. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+711,It has been observed that a single tap takes extra effort to close. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+712,The campus support team was informed that a single tap takes extra effort to close. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+713,A complaint was submitted because a single tap takes extra effort to close. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+714,"During a campus inspection, staff found that a single tap takes extra effort to close. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+715,Students reported that a cooler stand has a minor loose fitting. Please arrange the appropriate maintenance.,Main Building,Water Supply,Low
+716,A maintenance request states that a cooler stand has a minor loose fitting. This issue needs attention from the campus team.,Computer Laboratory,Water Supply,Low
+717,It has been observed that a cooler stand has a minor loose fitting. The problem was noticed during normal campus hours.,Library,Water Supply,Low
+718,The campus support team was informed that a cooler stand has a minor loose fitting. Students are requesting that the issue be addressed.,Science Block,Water Supply,Low
+719,A complaint was submitted because a cooler stand has a minor loose fitting. The issue has been reported for resolution.,Auditorium,Water Supply,Low
+720,"During a campus inspection, staff found that a cooler stand has a minor loose fitting. Kindly investigate and take suitable action.",Canteen,Water Supply,Low
+721,Students reported that the campus network is completely unavailable across all academic buildings during examinations. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+722,A maintenance request states that the campus network is completely unavailable across all academic buildings during examinations. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+723,It has been observed that the campus network is completely unavailable across all academic buildings during examinations. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+724,The campus support team was informed that the campus network is completely unavailable across all academic buildings during examinations. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+725,A complaint was submitted because the campus network is completely unavailable across all academic buildings during examinations. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+726,"During a campus inspection, staff found that the campus network is completely unavailable across all academic buildings during examinations. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+727,Students reported that a network outage has stopped all online examination systems across campus. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+728,A maintenance request states that a network outage has stopped all online examination systems across campus. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+729,It has been observed that a network outage has stopped all online examination systems across campus. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+730,The campus support team was informed that a network outage has stopped all online examination systems across campus. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+731,A complaint was submitted because a network outage has stopped all online examination systems across campus. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+732,"During a campus inspection, staff found that a network outage has stopped all online examination systems across campus. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+733,Students reported that the main network failure has disconnected every computer laboratory. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+734,A maintenance request states that the main network failure has disconnected every computer laboratory. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+735,It has been observed that the main network failure has disconnected every computer laboratory. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+736,The campus support team was informed that the main network failure has disconnected every computer laboratory. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+737,A complaint was submitted because the main network failure has disconnected every computer laboratory. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+738,"During a campus inspection, staff found that the main network failure has disconnected every computer laboratory. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+739,Students reported that campus-wide internet failure is preventing essential academic operations. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+740,A maintenance request states that campus-wide internet failure is preventing essential academic operations. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+741,It has been observed that campus-wide internet failure is preventing essential academic operations. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+742,The campus support team was informed that campus-wide internet failure is preventing essential academic operations. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+743,A complaint was submitted because campus-wide internet failure is preventing essential academic operations. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+744,"During a campus inspection, staff found that campus-wide internet failure is preventing essential academic operations. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+745,Students reported that the core network outage has disabled online attendance and examination services. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+746,A maintenance request states that the core network outage has disabled online attendance and examination services. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+747,It has been observed that the core network outage has disabled online attendance and examination services. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+748,The campus support team was informed that the core network outage has disabled online attendance and examination services. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+749,A complaint was submitted because the core network outage has disabled online attendance and examination services. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+750,"During a campus inspection, staff found that the core network outage has disabled online attendance and examination services. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+751,Students reported that all campus Wi-Fi access points are offline during a scheduled assessment. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+752,A maintenance request states that all campus Wi-Fi access points are offline during a scheduled assessment. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+753,It has been observed that all campus Wi-Fi access points are offline during a scheduled assessment. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+754,The campus support team was informed that all campus Wi-Fi access points are offline during a scheduled assessment. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+755,A complaint was submitted because all campus Wi-Fi access points are offline during a scheduled assessment. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+756,"During a campus inspection, staff found that all campus Wi-Fi access points are offline during a scheduled assessment. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+757,Students reported that a major network failure has halted digital teaching across the campus. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+758,A maintenance request states that a major network failure has halted digital teaching across the campus. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+759,It has been observed that a major network failure has halted digital teaching across the campus. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+760,The campus support team was informed that a major network failure has halted digital teaching across the campus. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+761,A complaint was submitted because a major network failure has halted digital teaching across the campus. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+762,"During a campus inspection, staff found that a major network failure has halted digital teaching across the campus. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+763,Students reported that internet connectivity is unavailable throughout the entire institution. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+764,A maintenance request states that internet connectivity is unavailable throughout the entire institution. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+765,It has been observed that internet connectivity is unavailable throughout the entire institution. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+766,The campus support team was informed that internet connectivity is unavailable throughout the entire institution. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+767,A complaint was submitted because internet connectivity is unavailable throughout the entire institution. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+768,"During a campus inspection, staff found that internet connectivity is unavailable throughout the entire institution. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+769,Students reported that the campus network outage has stopped essential online student services. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+770,A maintenance request states that the campus network outage has stopped essential online student services. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+771,It has been observed that the campus network outage has stopped essential online student services. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+772,The campus support team was informed that the campus network outage has stopped essential online student services. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+773,A complaint was submitted because the campus network outage has stopped essential online student services. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+774,"During a campus inspection, staff found that the campus network outage has stopped essential online student services. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+775,Students reported that a complete network failure is disrupting examinations in multiple buildings. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,High
+776,A maintenance request states that a complete network failure is disrupting examinations in multiple buildings. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,High
+777,It has been observed that a complete network failure is disrupting examinations in multiple buildings. The problem was noticed during normal campus hours.,Library,Wi-Fi,High
+778,The campus support team was informed that a complete network failure is disrupting examinations in multiple buildings. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,High
+779,A complaint was submitted because a complete network failure is disrupting examinations in multiple buildings. The issue has been reported for resolution.,Auditorium,Wi-Fi,High
+780,"During a campus inspection, staff found that a complete network failure is disrupting examinations in multiple buildings. Kindly investigate and take suitable action.",Canteen,Wi-Fi,High
+781,Students reported that wi-Fi is unavailable in the computer laboratory during practical sessions. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+782,A maintenance request states that wi-Fi is unavailable in the computer laboratory during practical sessions. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+783,It has been observed that wi-Fi is unavailable in the computer laboratory during practical sessions. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+784,The campus support team was informed that wi-Fi is unavailable in the computer laboratory during practical sessions. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+785,A complaint was submitted because wi-Fi is unavailable in the computer laboratory during practical sessions. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+786,"During a campus inspection, staff found that wi-Fi is unavailable in the computer laboratory during practical sessions. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+787,Students reported that internet connectivity is repeatedly dropping in the library. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+788,A maintenance request states that internet connectivity is repeatedly dropping in the library. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+789,It has been observed that internet connectivity is repeatedly dropping in the library. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+790,The campus support team was informed that internet connectivity is repeatedly dropping in the library. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+791,A complaint was submitted because internet connectivity is repeatedly dropping in the library. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+792,"During a campus inspection, staff found that internet connectivity is repeatedly dropping in the library. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+793,Students reported that students in one building are experiencing very slow campus Wi-Fi. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+794,A maintenance request states that students in one building are experiencing very slow campus Wi-Fi. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+795,It has been observed that students in one building are experiencing very slow campus Wi-Fi. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+796,The campus support team was informed that students in one building are experiencing very slow campus Wi-Fi. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+797,A complaint was submitted because students in one building are experiencing very slow campus Wi-Fi. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+798,"During a campus inspection, staff found that students in one building are experiencing very slow campus Wi-Fi. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+799,Students reported that the classroom network cannot reliably load learning resources. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+800,A maintenance request states that the classroom network cannot reliably load learning resources. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+801,It has been observed that the classroom network cannot reliably load learning resources. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+802,The campus support team was informed that the classroom network cannot reliably load learning resources. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+803,A complaint was submitted because the classroom network cannot reliably load learning resources. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+804,"During a campus inspection, staff found that the classroom network cannot reliably load learning resources. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+805,Students reported that wi-Fi coverage is poor across several rooms on one floor. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+806,A maintenance request states that wi-Fi coverage is poor across several rooms on one floor. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+807,It has been observed that wi-Fi coverage is poor across several rooms on one floor. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+808,The campus support team was informed that wi-Fi coverage is poor across several rooms on one floor. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+809,A complaint was submitted because wi-Fi coverage is poor across several rooms on one floor. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+810,"During a campus inspection, staff found that wi-Fi coverage is poor across several rooms on one floor. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+811,Students reported that frequent network interruptions are affecting online lectures. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+812,A maintenance request states that frequent network interruptions are affecting online lectures. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+813,It has been observed that frequent network interruptions are affecting online lectures. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+814,The campus support team was informed that frequent network interruptions are affecting online lectures. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+815,A complaint was submitted because frequent network interruptions are affecting online lectures. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+816,"During a campus inspection, staff found that frequent network interruptions are affecting online lectures. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+817,Students reported that the campus network is unavailable in one academic block. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+818,A maintenance request states that the campus network is unavailable in one academic block. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+819,It has been observed that the campus network is unavailable in one academic block. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+820,The campus support team was informed that the campus network is unavailable in one academic block. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+821,A complaint was submitted because the campus network is unavailable in one academic block. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+822,"During a campus inspection, staff found that the campus network is unavailable in one academic block. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+823,Students reported that multiple access points in the library are not connecting. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+824,A maintenance request states that multiple access points in the library are not connecting. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+825,It has been observed that multiple access points in the library are not connecting. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+826,The campus support team was informed that multiple access points in the library are not connecting. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+827,A complaint was submitted because multiple access points in the library are not connecting. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+828,"During a campus inspection, staff found that multiple access points in the library are not connecting. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+829,Students reported that internet speed is too slow for normal classroom activities. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+830,A maintenance request states that internet speed is too slow for normal classroom activities. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+831,It has been observed that internet speed is too slow for normal classroom activities. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+832,The campus support team was informed that internet speed is too slow for normal classroom activities. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+833,A complaint was submitted because internet speed is too slow for normal classroom activities. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+834,"During a campus inspection, staff found that internet speed is too slow for normal classroom activities. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+835,Students reported that students cannot maintain a stable connection in the study area. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Medium
+836,A maintenance request states that students cannot maintain a stable connection in the study area. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Medium
+837,It has been observed that students cannot maintain a stable connection in the study area. The problem was noticed during normal campus hours.,Library,Wi-Fi,Medium
+838,The campus support team was informed that students cannot maintain a stable connection in the study area. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Medium
+839,A complaint was submitted because students cannot maintain a stable connection in the study area. The issue has been reported for resolution.,Auditorium,Wi-Fi,Medium
+840,"During a campus inspection, staff found that students cannot maintain a stable connection in the study area. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Medium
+841,Students reported that wi-Fi is slightly slow in one corner of the library. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+842,A maintenance request states that wi-Fi is slightly slow in one corner of the library. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+843,It has been observed that wi-Fi is slightly slow in one corner of the library. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+844,The campus support team was informed that wi-Fi is slightly slow in one corner of the library. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+845,A complaint was submitted because wi-Fi is slightly slow in one corner of the library. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+846,"During a campus inspection, staff found that wi-Fi is slightly slow in one corner of the library. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+847,Students reported that one student device needs to reconnect to the campus network. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+848,A maintenance request states that one student device needs to reconnect to the campus network. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+849,It has been observed that one student device needs to reconnect to the campus network. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+850,The campus support team was informed that one student device needs to reconnect to the campus network. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+851,A complaint was submitted because one student device needs to reconnect to the campus network. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+852,"During a campus inspection, staff found that one student device needs to reconnect to the campus network. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+853,Students reported that the Wi-Fi signal is weak near a single classroom seat. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+854,A maintenance request states that the Wi-Fi signal is weak near a single classroom seat. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+855,It has been observed that the Wi-Fi signal is weak near a single classroom seat. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+856,The campus support team was informed that the Wi-Fi signal is weak near a single classroom seat. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+857,A complaint was submitted because the Wi-Fi signal is weak near a single classroom seat. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+858,"During a campus inspection, staff found that the Wi-Fi signal is weak near a single classroom seat. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+859,Students reported that a network login page takes longer than usual to load. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+860,A maintenance request states that a network login page takes longer than usual to load. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+861,It has been observed that a network login page takes longer than usual to load. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+862,The campus support team was informed that a network login page takes longer than usual to load. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+863,A complaint was submitted because a network login page takes longer than usual to load. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+864,"During a campus inspection, staff found that a network login page takes longer than usual to load. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+865,Students reported that one access point name is displayed incorrectly. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+866,A maintenance request states that one access point name is displayed incorrectly. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+867,It has been observed that one access point name is displayed incorrectly. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+868,The campus support team was informed that one access point name is displayed incorrectly. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+869,A complaint was submitted because one access point name is displayed incorrectly. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+870,"During a campus inspection, staff found that one access point name is displayed incorrectly. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+871,Students reported that wi-Fi briefly disconnects in a small study area. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+872,A maintenance request states that wi-Fi briefly disconnects in a small study area. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+873,It has been observed that wi-Fi briefly disconnects in a small study area. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+874,The campus support team was informed that wi-Fi briefly disconnects in a small study area. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+875,A complaint was submitted because wi-Fi briefly disconnects in a small study area. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+876,"During a campus inspection, staff found that wi-Fi briefly disconnects in a small study area. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+877,Students reported that a single device is having trouble joining the guest network. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+878,A maintenance request states that a single device is having trouble joining the guest network. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+879,It has been observed that a single device is having trouble joining the guest network. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+880,The campus support team was informed that a single device is having trouble joining the guest network. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+881,A complaint was submitted because a single device is having trouble joining the guest network. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+882,"During a campus inspection, staff found that a single device is having trouble joining the guest network. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+883,Students reported that the network signal fluctuates occasionally near one desk. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+884,A maintenance request states that the network signal fluctuates occasionally near one desk. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+885,It has been observed that the network signal fluctuates occasionally near one desk. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+886,The campus support team was informed that the network signal fluctuates occasionally near one desk. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+887,A complaint was submitted because the network signal fluctuates occasionally near one desk. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+888,"During a campus inspection, staff found that the network signal fluctuates occasionally near one desk. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+889,Students reported that one browser cannot remember the campus Wi-Fi login. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+890,A maintenance request states that one browser cannot remember the campus Wi-Fi login. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+891,It has been observed that one browser cannot remember the campus Wi-Fi login. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+892,The campus support team was informed that one browser cannot remember the campus Wi-Fi login. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+893,A complaint was submitted because one browser cannot remember the campus Wi-Fi login. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+894,"During a campus inspection, staff found that one browser cannot remember the campus Wi-Fi login. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low
+895,Students reported that internet speed is slightly reduced for one user. Please arrange the appropriate maintenance.,Main Building,Wi-Fi,Low
+896,A maintenance request states that internet speed is slightly reduced for one user. This issue needs attention from the campus team.,Computer Laboratory,Wi-Fi,Low
+897,It has been observed that internet speed is slightly reduced for one user. The problem was noticed during normal campus hours.,Library,Wi-Fi,Low
+898,The campus support team was informed that internet speed is slightly reduced for one user. Students are requesting that the issue be addressed.,Science Block,Wi-Fi,Low
+899,A complaint was submitted because internet speed is slightly reduced for one user. The issue has been reported for resolution.,Auditorium,Wi-Fi,Low
+900,"During a campus inspection, staff found that internet speed is slightly reduced for one user. Kindly investigate and take suitable action.",Canteen,Wi-Fi,Low

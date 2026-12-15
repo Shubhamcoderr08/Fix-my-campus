@@ -1,0 +1,362 @@
+
+/* ==========================================
+   CATEGORY SUGGESTION COMPONENT
+========================================== */
+
+.category-suggestion {
+
+  margin: 12px 0 20px;
+
+  padding: 20px;
+
+  border: 1px solid #bfdbfe;
+
+  border-radius: 10px;
+
+  background: #eff6ff;
+
+  color: #172033;
+
+}
+
+
+.suggestion-heading {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 15px;
+
+}
+
+
+.suggestion-heading h3 {
+
+  margin: 0 0 5px;
+
+  font-size: 17px;
+
+  color: #1d4ed8;
+
+}
+
+
+.suggestion-heading p {
+
+  margin: 0;
+
+  font-size: 13px;
+
+  color: #475569;
+
+}
+
+
+/* ==========================================
+   PREDICTION BUTTON
+========================================== */
+
+.predict-button {
+
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+
+}
+
+
+.predict-button:hover:not(:disabled) {
+
+  background: #1d4ed8;
+
+}
+
+
+.predict-button:disabled {
+
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+}
+
+
+/* ==========================================
+   PREDICTION RESULT
+========================================== */
+
+.prediction-result {
+
+  margin-top: 18px;
+
+  padding: 18px;
+
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  border: 1px solid #dbeafe;
+
+}
+
+
+.prediction-label {
+
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+}
+
+
+.predicted-category {
+
+  margin: 5px 0 8px;
+
+  font-size: 23px;
+
+  color: #2563eb;
+
+}
+
+
+.prediction-score {
+
+  margin: 0;
+
+  font-size: 14px;
+
+  color: #475569;
+
+}
+
+
+/* ==========================================
+   CATEGORY SCORES
+========================================== */
+
+.score-section {
+
+  margin-top: 20px;
+
+}
+
+
+.score-section h4 {
+
+  margin-bottom: 14px;
+
+  font-size: 15px;
+
+  color: #172033;
+
+}
+
+
+.score-item {
+
+  margin-bottom: 13px;
+
+}
+
+
+.score-label {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-bottom: 5px;
+
+  font-size: 13px;
+
+  color: #334155;
+
+}
+
+
+.score-track {
+
+  width: 100%;
+
+  height: 9px;
+
+  background: #e2e8f0;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+}
+
+
+.score-fill {
+
+  height: 100%;
+
+  background: #3b82f6;
+
+  border-radius: 20px;
+
+  transition: width 0.3s ease;
+
+}
+
+
+/* ==========================================
+   ACCEPT SUGGESTION BUTTON
+========================================== */
+
+.accept-suggestion-button {
+
+  width: 100%;
+
+  margin-top: 15px;
+
+  padding: 12px;
+
+  background: #15803d;
+
+  color: #ffffff;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+}
+
+
+.accept-suggestion-button:hover {
+
+  background: #166534;
+
+}
+
+
+.prediction-disclaimer {
+
+  margin: 12px 0 0;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+
+  color: #64748b;
+
+}
+
+
+.prediction-error {
+
+  margin-top: 12px;
+
+  color: #dc2626;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+}
+
+
+/* ==========================================
+   DARK MODE
+========================================== */
+
+.app.dark .category-suggestion {
+
+  background: #1e3a5f;
+
+  border-color: #334155;
+
+  color: #f8fafc;
+
+}
+
+
+.app.dark .suggestion-heading h3 {
+
+  color: #93c5fd;
+
+}
+
+
+.app.dark .suggestion-heading p {
+
+  color: #cbd5e1;
+
+}
+
+
+.app.dark .prediction-result {
+
+  background: #334155;
+
+  border-color: #475569;
+
+}
+
+
+.app.dark .predicted-category {
+
+  color: #93c5fd;
+
+}
+
+
+.app.dark .prediction-score,
+
+.app.dark .prediction-label,
+
+.app.dark .score-label,
+
+.app.dark .score-section h4 {
+
+  color: #e2e8f0;
+
+}
+
+
+.app.dark .score-track {
+
+  background: #475569;
+
+}
+
+
+.app.dark .prediction-disclaimer {
+
+  color: #cbd5e1;
+
+}

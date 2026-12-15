@@ -1,0 +1,31 @@
+complaint,actual_category,predicted_category,correct_prediction
+The campus internet is unavailable in the library.,Wi-Fi,Wi-Fi,True
+My phone cannot connect to the college wireless network.,Wi-Fi,Wi-Fi,True
+Online classes keep buffering because of poor internet.,Wi-Fi,Wi-Fi,True
+The network connection drops whenever I enter the lab.,Wi-Fi,Wi-Fi,True
+Wi-Fi authentication fails even with the correct password.,Wi-Fi,Wi-Fi,True
+Internet access is extremely slow in the hostel study room.,Wi-Fi,Wi-Fi,True
+A classroom door hinge has broken.,Infrastructure,Infrastructure,True
+The ceiling has developed visible cracks.,Infrastructure,Infrastructure,True
+The college staircase railing is damaged.,Infrastructure,Infrastructure,True
+Several chairs in the auditorium are broken.,Infrastructure,Electrical,False
+The roof leaks whenever it rains.,Infrastructure,Electrical,False
+A section of the corridor flooring is damaged.,Infrastructure,Infrastructure,True
+The laboratory computer monitor does not turn on.,Electrical,Electrical,True
+The classroom tube lights are not working.,Electrical,Electrical,True
+A switchboard is producing sparks.,Electrical,Electrical,True
+The lecture hall fan makes a loud electrical noise.,Electrical,Electrical,True
+The projector is not receiving power.,Electrical,Electrical,True
+The classroom microphone has stopped functioning.,Electrical,Electrical,True
+The drinking water tap near the office is dry.,Water Supply,Water Supply,True
+Water is continuously leaking from the bathroom pipe.,Water Supply,Water Supply,True
+The hostel water tank is not being filled.,Water Supply,Water Supply,True
+There is no water available at the campus cooler.,Water Supply,Water Supply,True
+The washroom faucet has very weak water flow.,Water Supply,Water Supply,True
+The drinking water facility is temporarily unavailable.,Water Supply,Water Supply,True
+Dust has accumulated on the library tables.,Cleanliness,Cleanliness,True
+The cafeteria bins are overflowing with waste.,Cleanliness,Cleanliness,True
+The washroom has an unpleasant smell.,Cleanliness,Cleanliness,True
+Food leftovers are scattered around the canteen.,Cleanliness,Cleanliness,True
+The classroom floor is covered with litter.,Cleanliness,Cleanliness,True
+Garbage has not been collected from the garden area.,Cleanliness,Cleanliness,True

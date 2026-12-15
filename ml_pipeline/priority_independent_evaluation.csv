@@ -1,0 +1,61 @@
+complaint_id,complaint,location,category,priority
+1,A burning smell is coming from the main electrical panel outside the computer laboratory.,Computer laboratory,Electrical,High
+2,Exposed live wires are hanging beside the staircase where students pass.,Main staircase,Electrical,High
+3,Sparks are coming from a damaged power socket in the chemistry laboratory.,Chemistry laboratory,Electrical,High
+4,The electrical distribution board is overheating and students can smell smoke.,Engineering block,Electrical,High
+5,"The lights in an entire lecture hall are not working, making the afternoon class difficult.",Lecture hall 2,Electrical,Medium
+6,Several ceiling fans in the library have stopped working during study hours.,Central library,Electrical,Medium
+7,Power outlets along one row of the computer lab are not functioning.,Computer laboratory,Electrical,Medium
+8,The projector power supply keeps cutting out during lectures for the whole class.,Seminar room,Electrical,Medium
+9,One desk lamp in the reading corner has a loose switch but other lights work.,Library reading corner,Electrical,Low
+10,A single corridor light near an unused storage room is not turning on.,Storage corridor,Electrical,Low
+11,The indicator light on one classroom switch is not glowing.,Classroom 104,Electrical,Low
+12,One charging point at the back of the common room is not working.,Student common room,Electrical,Low
+13,A large section of ceiling plaster has fallen in a classroom and the remaining ceiling looks unstable.,Classroom 301,Infrastructure,High
+14,A deep crack has appeared in a supporting column near the crowded auditorium entrance.,Auditorium entrance,Infrastructure,High
+15,The main staircase handrail has detached and the steps are unsafe to use.,Main staircase,Infrastructure,High
+16,"A section of the corridor floor has collapsed, leaving a dangerous opening in the walking path.",Science block corridor,Infrastructure,High
+17,Water leaks through the classroom roof whenever it rains and several benches cannot be used.,Classroom 205,Infrastructure,Medium
+18,"Multiple desks in the lecture room are broken, leaving students without proper seating.",Lecture room 1,Infrastructure,Medium
+19,The ramp to the academic building is damaged and difficult for wheelchair users to access.,Academic building entrance,Infrastructure,Medium
+20,The auditorium doors are jammed and the scheduled student event is delayed.,Auditorium,Infrastructure,Medium
+21,A small patch of paint is peeling from the wall in an otherwise usable classroom.,Classroom 112,Infrastructure,Low
+22,One tile is chipped near the edge of a low-traffic passage.,Old building passage,Infrastructure,Low
+23,A cupboard handle is loose in an empty seminar room.,Seminar room 3,Infrastructure,Low
+24,The notice board frame in the department corridor is slightly tilted.,IT department corridor,Infrastructure,Low
+25,A sewage overflow has spread across the washroom floor and is creating an immediate hygiene hazard.,Ground-floor washroom,Cleanliness,High
+26,A large amount of chemical waste has been spilled in the laboratory and the area has not been secured.,Chemistry laboratory,Cleanliness,High
+27,Waste has accumulated near the cafeteria kitchen and there is a strong foul smell attracting pests.,Cafeteria kitchen,Cleanliness,High
+28,A blocked drainage channel is overflowing with dirty water into the crowded campus walkway.,Main campus walkway,Cleanliness,High
+29,The washrooms in the academic block have not been cleaned and several cubicles are unusable.,Academic block washrooms,Cleanliness,Medium
+30,Overflowing garbage bins are causing a persistent smell outside the student canteen.,Student canteen,Cleanliness,Medium
+31,The lecture hall floor is dirty after an event and needs cleaning before the next class.,Lecture hall 4,Cleanliness,Medium
+32,"Dust and waste have built up in several areas of the library, affecting students using the space.",Central library,Cleanliness,Medium
+33,A few paper scraps have been left on the floor beside one classroom desk.,Classroom 108,Cleanliness,Low
+34,One small dustbin in the staff corridor is nearly full but is not overflowing.,Staff corridor,Cleanliness,Low
+35,There are light dust marks on a windowsill in an otherwise clean room.,Tutorial room,Cleanliness,Low
+36,A small food wrapper was left on a bench in the garden.,Campus garden,Cleanliness,Low
+37,The drinking water supply has stopped across the entire campus during a hot day.,Campus-wide,Water Supply,High
+38,A major water pipe has burst and flooding is spreading through the ground-floor electrical area.,Ground floor,Water Supply,High
+39,The only water supply to the hospital and first-aid room has failed.,Medical room,Water Supply,High
+40,The campus water tank is contaminated and students have been advised not to drink the water.,Main water tank,Water Supply,High
+41,The drinking water cooler on the second floor is not dispensing water for students in that block.,Second floor,Water Supply,Medium
+42,Water pressure is very low in all washrooms of the science building.,Science building,Water Supply,Medium
+43,The taps in the cafeteria have no running water during lunch service.,Cafeteria,Water Supply,Medium
+44,The water filter in the library has stopped working and visitors must use another floor.,Central library,Water Supply,Medium
+45,One tap in a rarely used washroom drips slowly when turned off.,Basement washroom,Water Supply,Low
+46,"The water cooler display panel is blank, although water is still available.",Administrative block,Water Supply,Low
+47,A minor leak is visible below one washbasin but the area remains usable.,First-floor washroom,Water Supply,Low
+48,The bottle-filling station has a loose label indicating the filter replacement date.,Sports complex,Water Supply,Low
+49,The campus network is completely down across all academic buildings during online examinations.,Campus-wide,Wi-Fi,High
+50,The network outage has disconnected the entire examination centre and the digital test cannot continue.,Examination centre,Wi-Fi,High
+51,"All campus internet access has failed, stopping essential online admissions processing.",Admissions office,Wi-Fi,High
+52,The central network failure has disabled connectivity for every department and critical campus services.,Campus-wide,Wi-Fi,High
+53,Students in the entire third-floor computer lab cannot connect to campus Wi-Fi for their scheduled practical.,Computer laboratory,Wi-Fi,Medium
+54,The Wi-Fi connection in the library is repeatedly disconnecting for many students.,Central library,Wi-Fi,Medium
+55,The network is very slow throughout the business studies block and online lectures keep buffering.,Business studies block,Wi-Fi,Medium
+56,Several classrooms in the east wing are unable to access the learning portal over campus Wi-Fi.,East wing,Wi-Fi,Medium
+57,"The Wi-Fi signal is slightly weak at one corner seat in the library, while nearby seats work normally.",Central library,Wi-Fi,Low
+58,"A single student device cannot connect to the guest network, but other devices are connected.",Student lounge,Wi-Fi,Low
+59,The network name is displayed incorrectly on the notice near one classroom.,Classroom 210,Wi-Fi,Low
+60,The Wi-Fi connection briefly drops in one small study room but reconnects automatically.,Study room 2,Wi-Fi,Low
