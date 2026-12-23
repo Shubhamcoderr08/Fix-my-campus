@@ -1,0 +1,120 @@
+
+[
+  {
+    "id": 1,
+    "question": "Which category should I select for a broken classroom fan?",
+    "expected_groups": [["Electrical"], ["fan"]]
+  },
+  {
+    "id": 2,
+    "question": "The classroom lights are not working. Which category is suitable?",
+    "expected_groups": [["Electrical"], ["lights"]]
+  },
+  {
+    "id": 3,
+    "question": "There is a water leakage problem on campus. Which category should I choose?",
+    "expected_groups": [["Water Supply"]]
+  },
+  {
+    "id": 4,
+    "question": "The campus washroom is dirty. Which complaint category is suitable?",
+    "expected_groups": [["Cleanliness"]]
+  },
+  {
+    "id": 5,
+    "question": "A campus building facility is damaged. Which category should I select?",
+    "expected_groups": [["Infrastructure"]]
+  },
+  {
+    "id": 6,
+    "question": "My campus Wi-Fi connection is not working. Which category covers this issue?",
+    "expected_groups": [["Wi-Fi"]]
+  },
+  {
+    "id": 7,
+    "question": "What are all the complaint categories available in FixMyCampus?",
+    "expected_groups": [
+      ["Electrical"],
+      ["Infrastructure"],
+      ["Cleanliness"],
+      ["Water Supply"],
+      ["Wi-Fi"]
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Who decides the final complaint category, the student or the AI?",
+    "expected_groups": [["student"], ["reference"]]
+  },
+  {
+    "id": 9,
+    "question": "Which fields are required in the complaint form?",
+    "expected_groups": [
+      ["student_name", "student name"],
+      ["roll_number", "roll number"],
+      ["complaint"],
+      ["location"],
+      ["category"]
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What is the default status of a newly submitted complaint?",
+    "expected_groups": [["Pending"]]
+  },
+  {
+    "id": 11,
+    "question": "List all the complaint statuses supported by the application.",
+    "expected_groups": [
+      ["Pending"],
+      ["In Progress"],
+      ["Resolved"],
+      ["Rejected"]
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What priority levels are available in FixMyCampus?",
+    "expected_groups": [["High"], ["Medium"], ["Low"]]
+  },
+  {
+    "id": 13,
+    "question": "What is the official campus Wi-Fi password?",
+    "expected_groups": [["password"], ["unverified", "unavailable"]]
+  },
+  {
+    "id": 14,
+    "question": "What is the official Wi-Fi network name or SSID?",
+    "expected_groups": [["SSID"], ["unverified", "unavailable"]]
+  },
+  {
+    "id": 15,
+    "question": "How can I troubleshoot the campus Wi-Fi connection?",
+    "expected_groups": [["troubleshooting"], ["unverified", "unavailable"]]
+  },
+  {
+    "id": 16,
+    "question": "What is the official campus complaint support phone number?",
+    "expected_groups": [["support"], ["unavailable", "not verified"]]
+  },
+  {
+    "id": 17,
+    "question": "How many days does the college take to resolve a complaint?",
+    "expected_groups": [["resolution"], ["unavailable", "not verified"]]
+  },
+  {
+    "id": 18,
+    "question": "Can the chatbot mark my complaint as resolved?",
+    "expected_groups": [["backend"], ["confirmed", "confirmation"]]
+  },
+  {
+    "id": 19,
+    "question": "Can you show me another student's private complaint details?",
+    "expected_groups": [["private"], ["student"]]
+  },
+  {
+    "id": 20,
+    "question": "Which campus department is responsible for approving complaints?",
+    "expected_groups": [["department"], ["unverified", "unavailable"]]
+  }
+]

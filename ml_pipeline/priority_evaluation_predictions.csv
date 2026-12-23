@@ -53,7 +53,7 @@ complaint_id,complaint,location,category,priority,predicted_priority,correct
 52,The central network failure has disabled connectivity for every department and critical campus services.,Campus-wide,Wi-Fi,High,High,True
 53,Students in the entire third-floor computer lab cannot connect to campus Wi-Fi for their scheduled practical.,Computer laboratory,Wi-Fi,Medium,Medium,True
 54,The Wi-Fi connection in the library is repeatedly disconnecting for many students.,Central library,Wi-Fi,Medium,Medium,True
-55,The network is very slow throughout the business studies block and online lectures keep buffering.,Business studies block,Wi-Fi,Medium,High,False
+55,The network is very slow throughout the business studies block and online lectures keep buffering.,Business studies block,Wi-Fi,Medium,Medium,True
 56,Several classrooms in the east wing are unable to access the learning portal over campus Wi-Fi.,East wing,Wi-Fi,Medium,Medium,True
 57,"The Wi-Fi signal is slightly weak at one corner seat in the library, while nearby seats work normally.",Central library,Wi-Fi,Low,Low,True
 58,"A single student device cannot connect to the guest network, but other devices are connected.",Student lounge,Wi-Fi,Low,Low,True

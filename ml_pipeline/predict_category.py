@@ -1,13 +1,20 @@
 
 import joblib
+import sys
 from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = BASE_DIR.parent
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from ml_pipeline.category_text import normalize_complaint_text
 
 
 # ==========================================
 # STEP 1: DEFINE MODEL PATH
 # ==========================================
-
-BASE_DIR = Path(__file__).resolve().parent
 
 MODEL_PATH = (
     BASE_DIR
@@ -45,21 +52,16 @@ def predict_complaint_category(complaint_text):
 
     # Predict category
     predicted_category = model.predict(
-        [complaint_text]
+        [normalize_complaint_text(complaint_text)]
     )[0]
 
     # Get probability scores
     probabilities = model.predict_proba(
-        [complaint_text]
+        [normalize_complaint_text(complaint_text)]
     )[0]
 
     # Get the highest probability
     confidence = probabilities.max()
-
-    # Find category associated with highest probability
-    predicted_index = probabilities.argmax()
-
-    category = model.classes_[predicted_index]
 
     # Display results
     print("\n========== PREDICTION RESULT ==========")

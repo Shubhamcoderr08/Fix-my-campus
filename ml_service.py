@@ -2,6 +2,8 @@
 from pathlib import Path
 import joblib
 
+from ml_pipeline.category_text import normalize_complaint_text
+
 # ==========================================
 # 1. MODEL FILE CONFIGURATION
 # ==========================================
@@ -53,13 +55,15 @@ def predict_category(complaint_text: str):
         )
 
     # Predict category
+    normalized_text = normalize_complaint_text(complaint_text)
+
     predicted_category = model.predict(
-        [complaint_text]
+        [normalized_text]
     )[0]
 
     # Get model scores
     probabilities = model.predict_proba(
-        [complaint_text]
+        [normalized_text]
     )[0]
 
     # Retrieve category names

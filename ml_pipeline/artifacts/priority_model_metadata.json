@@ -6,9 +6,13 @@
     ],
     "target": "priority",
     "dataset_records": 900,
-    "training_records": 720,
-    "testing_records": 180,
-    "split": "Stratified 80/20",
+    "training_records": 900,
+    "validation_records_per_fold": 180,
+    "evaluation": "5-fold StratifiedGroupKFold",
+    "grouping": "6 rows per synthetic scenario",
+    "evaluation_accuracy": 0.8389,
+    "evaluation_macro_f1": 0.8397,
     "random_state": 42,
+    "classifier_c": 8.0,
     "note": "Synthetic prototype data; validate with independent human-reviewed complaints."
 }

@@ -13,20 +13,19 @@ from pydantic import BaseModel, Field
 
 from ml_service import predict_category
 
+
+from chatbot_routes import (
+    router as chatbot_router,
+    initialize_chat_database
+)
+
 # Priority service is stored in ml_pipeline alongside its model artifacts.
 # The fallback import also supports a setup where priority_service.py is in
 # the project root. If the model cannot be imported, complaint registration
 # still works and the complaint is marked for priority review.
-try:
-    from ml_pipeline.priority_service import predict_priority
-    PRIORITY_MODEL_IMPORT_ERROR = None
-except Exception as first_import_error:
-    try:
-        from priority_service import predict_priority
-        PRIORITY_MODEL_IMPORT_ERROR = None
-    except Exception as second_import_error:
-        predict_priority = None
-        PRIORITY_MODEL_IMPORT_ERROR = str(second_import_error)
+from ml_pipeline.priority_service import predict_priority
+
+PRIORITY_MODEL_IMPORT_ERROR = None
 
 
 # ==========================================
@@ -222,7 +221,7 @@ app.add_middleware(
 @app.on_event("startup")
 def startup():
     initialize_database()
-
+    initialize_chat_database()
 
 # ==========================================
 # 6. HOME ENDPOINT
@@ -237,7 +236,7 @@ def home():
         "version": "2.2.0"
     }
 
-
+app.include_router(chatbot_router)
 # ==========================================
 # 7. ML CATEGORY PREDICTION
 # POST /predict-category

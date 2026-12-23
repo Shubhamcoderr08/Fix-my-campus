@@ -6,4 +6,3 @@ complaint_id,complaint,location,category,priority,predicted_priority,correct
 26,A large amount of chemical waste has been spilled in the laboratory and the area has not been secured.,Chemistry laboratory,Cleanliness,High,Medium,False
 36,A small food wrapper was left on a bench in the garden.,Campus garden,Cleanliness,Low,Medium,False
 46,"The water cooler display panel is blank, although water is still available.",Administrative block,Water Supply,Low,High,False
-55,The network is very slow throughout the business studies block and online lectures keep buffering.,Business studies block,Wi-Fi,Medium,High,False

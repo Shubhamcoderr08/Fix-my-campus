@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from "react";
 import "./App.css";
+import ChatAssistant from "./ChatAssistant.jsx";
 
 const API_URL =
   import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000";
@@ -32,6 +33,7 @@ const INITIAL_FORM_DATA = {
 
 function App() {
   const [darkMode, setDarkMode] = useState(false);
+  const [activeView, setActiveView] = useState("dashboard");
 
   const [complaints, setComplaints] = useState([]);
   const [fetchLoading, setFetchLoading] = useState(true);
@@ -503,16 +505,39 @@ function App() {
           </div>
         </div>
 
-        <button
-          type="button"
-          className="theme-button"
-          onClick={() => setDarkMode((previous) => !previous)}
-        >
-          {darkMode ? "☀ Light Mode" : "☾ Dark Mode"}
-        </button>
+        <div className="navbar-actions">
+          <button
+            type="button"
+            className="theme-button"
+            onClick={() => setDarkMode((previous) => !previous)}
+          >
+            {darkMode ? "☀ Light Mode" : "☾ Dark Mode"}
+          </button>
+          <button
+            type="button"
+            className={`assistant-launcher ${
+              activeView === "chat" ? "active" : ""
+            }`}
+            onClick={() =>
+              setActiveView((previous) =>
+                previous === "chat" ? "dashboard" : "chat"
+              )
+            }
+            aria-pressed={activeView === "chat"}
+          >
+            <span aria-hidden="true">✦</span>
+            {activeView === "chat" ? "Back to dashboard" : "Ask assistant"}
+          </button>
+        </div>
       </header>
 
       {/* MAIN DASHBOARD */}
+      {activeView === "chat" ? (
+        <ChatAssistant
+          apiUrl={API_URL}
+          onBack={() => setActiveView("dashboard")}
+        />
+      ) : (
       <main className="dashboard">
         <div className="dashboard-heading">
           <div>
@@ -1097,6 +1122,7 @@ function App() {
           </div>
         </section>
       </main>
+      )}
     </div>
   );
 }
